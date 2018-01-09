@@ -1,3 +1,4 @@
+## Domain
 **User (AppUser)** - application user who can submit or review documents based on role. 
 
 **Role (UserRole)** - role of a User that determines what he can do.
@@ -23,4 +24,7 @@ Document Statuses:
 * **Accepted** - the Expert has reviewed the Approved Document and accepts the request
 * **Declined** - the Expert has reviewed the Approved Document and declines the request
 
-**Status Change**  - entity that represents the specific change of Document Status. Contains Status that the Document has been changed to, User that has changed the status, date and time of the change and optional **Message** that provides reasoning of the change
+**Status Change**  - entity that represents the specific change of Document Status (stage of the Review). Contains Status that the Document has been changed to, User that has changed the status, date and time of the change and optional **Message** that provides reasoning of the change
+
+## Infrastructure
+**AppIdentityUser** and **AppIdentityRole** are not part of the domain and are used for authentication in the application layer
